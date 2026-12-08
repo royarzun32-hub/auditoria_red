@@ -1,0 +1,6 @@
+2026-12-07 02:44:03 - INFO - Conexión simulada exitosa con 192.168.100.1
+2026-12-07 02:44:03 - INFO - Auditoría de seguridad correcta en 192.168.100.1
+2026-12-07 02:44:03 - INFO - Verificación de medidas de seguridad completada en 192.168.100.1
+2026-12-07 02:44:03 - INFO - Respaldo generado: backup_192.168.100.1_20261207_024403.cfg
+2026-12-07 02:44:03 - INFO - SHA-256 del respaldo: 97cad3522da4f71a5b9dfb744f309238e5c9abfdc5b84a131171898ee9f16c50
+2026-12-07 02:44:03 - ERROR - [CRITICAL_TIMEOUT] Error en 10.255.255.99: Tiempo de espera agotado.
